@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Create Your Job Discovery Profile</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Create Your Job Discovery Profile</h1>
+  </header>
+
+  <form>
+
+    <!-- Personal Information -->
+    <fieldset>
+      <legend>Personal Information</legend>
+      <div class="row">
+        <div class="column">
+          <label for="name">Full Name:</label>
+          <input type="text" id="name" name="name">
+        </div>
+        <div class="column">
+          <label for="email">Email:</label>
+          <input type="email" id="email" name="email">
+        </div>
+      </div>
+      <label for="dob">Date of Birth:</label>
+      <input type="date" id="dob" name="dob" class="long-input">
+    </fieldset>
+
+    <!-- Preferences -->
+    <fieldset>
+      <legend>Preferences</legend>
+      <div class="row">
+        <div class="column">
+          <label for="jobtype">Job Type:</label>
+          <select id="jobtype" name="jobtype">
+            <option value="">Select...</option>
+            <option value="fulltime">Full-time</option>
+            <option value="parttime">Part-time</option>
+            <option value="internship">Internship</option>
+          </select>
+        </div>
+        <div class="column">
+          <p>Work Location:</p>
+          <label><input type="checkbox" name="location" value="onsite"> Onsite</label>
+          <label><input type="checkbox" name="location" value="remote"> Remote</label>
+          <label><input type="checkbox" name="location" value="hybrid"> Hybrid</label>
+        </div>
+      </div>
+      <label for="salary">Salary Range:</label>
+      <input type="range" id="salary" name="salary" min="30000" max="150000">
+    </fieldset>
+
+    <!-- Profile Details + Accessibility -->
+    <fieldset>
+      <legend>Profile Details & Accessibility</legend>
+      <div class="row">
+        <div class="column">
+          <label for="bio">Bio:</label>
+          <textarea id="bio" name="bio"></textarea>
+
+          <label for="resume">Upload Resume:</label>
+          <input type="file" id="resume" name="resume">
+        </div>
+        <div class="column">
+          <p>Accessibility Options:</p>
+          <label><input type="radio" name="fontsize" value="small"> Small</label>
+          <label><input type="radio" name="fontsize" value="medium"> Medium</label>
+          <label><input type="radio" name="fontsize" value="large"> Large</label>
+
+          <label for="theme">Dark Mode:</label>
+          <input type="checkbox" id="theme" name="theme">
+
+          <label for="picture">Profile Picture:</label>
+          <input type="file" id="picture" name="picture" accept="image/*">
+          <div class="profile-preview" id="preview"></div>
+        </div>
+      </div>
+    </fieldset>
+
+    <!-- Account Setup -->
+    <fieldset>
+      <legend>Account Setup</legend>
+      <div class="row">
+        <div class="column">
+          <label for="username">Username:</label>
+          <input type="text" id="username" name="username">
+        </div>
+        <div class="column">
+          <label for="password">Password:</label>
+          <input type="password" id="password" name="password">
+        </div>
+      </div>
+      <label for="confirm">Confirm Password:</label>
+      <input type="password" id="confirm" name="confirm" class="short-input">
+    </fieldset>
+
+    <!-- Submit and Reset -->
+    <div class="row buttons">
+      <button type="submit">Submit</button>
+      <button type="reset">Reset</button>
+    </div>
+  </form>
+  </body>
+</html>
